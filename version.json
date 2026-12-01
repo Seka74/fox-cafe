@@ -1,7 +1,7 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "mandatory": true,
   "pageUrl": "https://seka74.github.io/fox-cafe/",
-  "downloadUrl": "https://github.com/Seka74/fox-cafe/releases/latest/download/FOX_Cafe_Setup_v1.4.0.exe",
-  "notes": "تحديث v1.4.0: صلاحية حذف الأوردرات نهائياً للمدير مع استرداد الخامات والخزنة + جرد الخامات بالقيمة والكميات + حماية كاملة لسجل الرقابة ضد الحذف."
+  "downloadUrl": "https://github.com/Seka74/fox-cafe/releases/latest/download/FOX_Cafe_Setup_v1.5.0.exe",
+  "notes": "تحديث v1.5.0: صلاحية حذف الأوردرات نهائياً للمدير مع استرداد الخامات والخزنة + جرد الخامات بالقيمة والكميات + حماية كاملة لسجل الرقابة ضد الحذف."
 }
